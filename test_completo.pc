@@ -1,0 +1,62 @@
+program prueba_completa
+{
+    // Declaraciones
+    int x, y, resultado;
+    float pi;
+    char letra;
+    int arr[10];
+
+    // Asignaciones simples
+    x = 5;
+    y = 0x1F;
+    pi = 3.14;
+    letra = 'A';
+    arr[0] = 100;
+
+    // Expresión aritmética con precedencia
+    resultado = x * 3 + y / 2 - 1;
+
+    // if / else
+    if (x > 0) {
+        resultado = x + 1;
+    } else {
+        resultado = 0;
+    }
+
+    // while
+    while (x > 0) {
+        x = x - 1;
+    }
+
+    // do-while
+    do {
+        y = y + 1;
+    } while(y < 10);
+
+    // for
+    for(x = 0 ; x < 10 ; x = x + 1) {
+        arr[0] = x * x;
+    }
+
+    // switch / case / default
+    switch (resultado) {
+        case 0 :
+            print("cero");
+        case 1 :
+            print("uno");
+        default :
+            print("otro");
+    }
+
+    // operadores lógicos
+    if (x > 0 && y < 100 || !resultado == 0) {
+        x = 1;
+    }
+
+    // entrada / salida
+    input(x, y);
+    print(x, y, resultado);
+
+    // return
+    return resultado;
+}
